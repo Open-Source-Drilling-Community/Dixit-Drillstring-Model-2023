@@ -53,7 +53,7 @@ TJOINT_DIA = "tj dia"
 ROP_VAL_1 = "rop val 1"
 ROP_VAL_2 = "rop val 2"
 RPM_VAL_1 = "rpm_val_1"
-RPM_VAL_2 = "rpm_val_1"
+RPM_VAL_2 = "rpm_val_2"
 
 A1 = "a1"
 A2 = "a2"
